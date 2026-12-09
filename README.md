@@ -43,7 +43,7 @@ Teaching low-level programming, assembly, C, and concurrency while developing au
 - Achieved **83–98% cache hit rates** using sentence-transformer embeddings and cosine similarity.
 - Designed a three-tier LRU cache that synthesizes Python programs from prompt clusters to bypass redundant LLM calls.
 
-### Threadpool with Visualizer
+### [Threadpool with Visualizer](https://potatotyper.page/jthreads/)
 `C++` `CMake` `React` `TypeScript` `D3.js`
 
 - Implemented a C++ threadpool with asynchronous results, synchronization primitives, and execution tracing.
