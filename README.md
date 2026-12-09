@@ -22,11 +22,11 @@ September 2025 – September 2026 · Data Visualization Container Team
 Reduced visualization load times by **42%**, save times by **22%**, and accelerated exports by **58%**. Eliminated SQL resource leaks across **60%** of team-owned workflows and implemented FIPS-compliant APIs.
 
 **[Vidio](https://www.vidio.com/) — Software Engineer Intern (2 Internships)**  
-Summer 2023 & Summer 2024  
+Summer 2023 & Summer 2024 · Discovery Page Team
 Built GCP-integrated media automation tools, automated Figma-to-Rails localization, and developed internal batch media upload infrastructure, saving **5+ hours/week** of manual work.
 
-**[University of British Columbia](https://www.ubc.ca/) — Head Teaching Assistant, CPSC 213**  
-January 2025 – Present  
+**[University of British Columbia](https://www.ubc.ca/) — Head Teaching Assistant, Low-Level Programming**  
+January 2025 – Present · CPSC 213
 Teaching low-level programming, assembly, C, and concurrency while developing automated grading and course infrastructure for **400+ students per term**.
 
 ## 🚀 Selected Projects
