@@ -5,7 +5,7 @@ I'm a Computer Science student and Head Teaching Assistant at the University of 
 
 Outside of work and teaching, I enjoy building Minecraft mods, experimenting with C++ projects, and running my own Minecraft SMP server.
 
-🌐 [Personal Website](https://potatotyper.page) · [LinkedIn](https://www.linkedin.com/in/james-johnson-tjhin/) · [Modrinth](https://modrinth.com/user/potatotyper)
+🌐 [Personal Website](https://potatotyper.page) · [LinkedIn](https://www.linkedin.com/in/james-tjhin/) · [Modrinth](https://modrinth.com/user/potatotyper)
 
 ## 💼 Experience
 
